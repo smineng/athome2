@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アットホーム｜障がい者グループホーム（稲美・播磨）</title>
+<meta name="description" content="兵庫県稲美町・播磨町の障がい者グループホーム「アットホーム」。プライベート個室、世話人常駐、体験利用もできます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --orange:#e8833a; --orange-d:#c96a24; --cream:#fff8ee; --cream2:#fdeedb;
+    --yellow:#f7d65a; --pink:#f4b6c2; --brown:#5a3a22; --text:#4a3828;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Zen Maru Gothic",sans-serif;color:var(--text);background:var(--cream);line-height:1.9;letter-spacing:.04em}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,248,238,.92);backdrop-filter:blur(6px);border-bottom:3px dotted var(--cream2)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;color:var(--brown);text-decoration:none}
+  .logo svg{width:34px;height:34px}
+  .logo small{display:block;font-size:11px;font-weight:500;color:var(--orange-d);letter-spacing:.1em;line-height:1}
+  .nav ul{display:flex;gap:26px;list-style:none;font-weight:700;font-size:15px}
+  .nav ul a{text-decoration:none}
+  .nav ul a:hover{color:var(--orange)}
+  .btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;box-shadow:0 4px 0 var(--orange-d);transition:.2s}
+  .btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--orange-d)}
+  .btn.line{background:#fff;color:var(--orange-d);border:2px solid var(--orange)}
+  @media(max-width:820px){.nav ul{display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:60px 0 90px;background:
+    radial-gradient(circle at 10% 20%,#ffe3c4 0 120px,transparent 121px),
+    radial-gradient(circle at 92% 80%,#ffe9a8 0 160px,transparent 161px),var(--cream)}
+  .hero-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
+  .hero h1{font-size:clamp(32px,4.6vw,54px);line-height:1.45;color:var(--brown);font-weight:900}
+  .hero h1 span{background:linear-gradient(transparent 62%,var(--yellow) 62%)}
+  .hero p.lead{margin:22px 0 30px;font-size:17px}
+  .hero .tag{display:inline-block;background:#fff;border:2px dashed var(--orange);color:var(--orange-d);font-weight:700;border-radius:999px;padding:4px 18px;font-size:14px;margin-bottom:18px}
+  .hero-photo{position:relative}
+  .hero-photo img{width:100%;aspect-ratio:4/3.3;object-fit:cover;border-radius:58% 42% 48% 52%/52% 46% 54% 48%;border:10px solid #fff;box-shadow:0 18px 40px rgba(120,70,20,.18)}
+  .hero-photo .sub{position:absolute;width:38%;left:-8%;bottom:-10%;border-radius:50%;aspect-ratio:1;object-fit:cover;border:8px solid #fff;box-shadow:0 10px 24px rgba(120,70,20,.2)}
+  .bubble{position:absolute;right:-4px;top:-8px;background:var(--pink);color:#fff;font-weight:900;width:110px;height:110px;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:15px;line-height:1.4;transform:rotate(8deg);box-shadow:0 6px 0 #e595a5}
+  @media(max-width:820px){.hero-grid{grid-template-columns:1fr}.hero-photo{margin:20px 10px 40px}}
+
+  .wave{display:block;width:100%;height:60px}
+
+  section{padding:90px 0}
+  .ttl{text-align:center;margin-bottom:50px}
+  .ttl .en{font-size:14px;color:var(--orange);font-weight:700;letter-spacing:.25em}
+  .ttl h2{font-size:clamp(24px,3vw,34px);color:var(--brown);font-weight:900}
+  .ttl h2::after{content:"";display:block;width:80px;height:10px;margin:12px auto 0;background:radial-gradient(circle,var(--orange) 3px,transparent 4px) 0 0/16px 10px repeat-x}
+
+  /* message */
+  .message{background:#fff}
+  .msg-box{max-width:760px;margin:0 auto;text-align:center;font-size:17px}
+  .msg-box p+p{margin-top:1.2em}
+  .msg-box .big{font-size:clamp(22px,2.8vw,30px);font-weight:900;color:var(--orange-d);margin-bottom:24px;line-height:1.6}
+
+  /* features */
+  .features{background:var(--cream)}
+  .feat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .feat{background:#fff;border-radius:28px;padding:34px 20px 28px;text-align:center;border:3px dashed var(--cream2);transition:.25s}
+  .feat:hover{transform:translateY(-6px);border-color:var(--orange)}
+  .feat .ico{width:84px;height:84px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;font-size:40px}
+  .feat:nth-child(odd) .ico{background:#fff1b8}
+  .feat:nth-child(even) .ico{background:#ffe0e6}
+  .feat h3{font-size:19px;color:var(--brown);margin-bottom:8px;line-height:1.5}
+  .feat p{font-size:14px}
+  @media(max-width:900px){.feat-grid{grid-template-columns:repeat(2,1fr)}}
+
+  /* day */
+  .day{background:#fff}
+  .timeline{display:grid;grid-template-columns:repeat(7,1fr);gap:0;position:relative;margin-top:10px}
+  .timeline::before{content:"";position:absolute;left:4%;right:4%;top:44px;height:6px;border-radius:3px;background:linear-gradient(90deg,#ffd28a,var(--orange),#a86a9a,#5a4a8a)}
+  .tl{text-align:center;position:relative}
+  .tl .time{font-weight:900;color:var(--brown);font-size:15px}
+  .tl .dot{width:24px;height:24px;border-radius:50%;background:#fff;border:5px solid var(--orange);margin:6px auto 12px;position:relative;z-index:1}
+  .tl .em{font-size:34px}
+  .tl .what{font-weight:700;font-size:15px}
+  .day-note{text-align:center;margin-top:36px;background:var(--cream);border-radius:20px;padding:22px;font-size:15px}
+  @media(max-width:760px){.timeline{grid-template-columns:1fr;gap:6px}.timeline::before{left:30px;right:auto;top:0;bottom:0;width:6px;height:auto}.tl{display:grid;grid-template-columns:60px 60px 40px 1fr;align-items:center;text-align:left}.tl .dot{margin:0 auto}.tl .time{order:-1}}
+
+  /* homes */
+  .homes{background:var(--cream)}
+  .home{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;background:#fff;border-radius:36px;padding:34px;box-shadow:0 10px 30px rgba(120,70,20,.08)}
+  .home+.home{margin-top:40px}
+  .home.rev{grid-template-columns:1fr 1.1fr}
+  .home.rev .pics{order:2}
+  .pics{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+  .pics img{width:100%;height:280px;object-fit:cover;border-radius:22px}
+  .home .label{display:inline-block;background:var(--orange);color:#fff;font-weight:900;padding:4px 18px;border-radius:999px;font-size:14px}
+  .home.rev .label{background:#e58aa0}
+  .home h3{font-size:28px;color:var(--brown);margin:10px 0 12px}
+  .home dl{display:grid;grid-template-columns:5em 1fr;gap:6px 10px;font-size:15px;margin-top:16px;border-top:2px dotted var(--cream2);padding-top:14px}
+  .home dt{font-weight:700;color:var(--orange-d)}
+  @media(max-width:820px){.home,.home.rev{grid-template-columns:1fr}.home.rev .pics{order:0}.pics img{height:200px}}
+
+  /* price */
+  .price{background:#fff}
+  .price-box{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+  .price-table{background:var(--cream);border-radius:28px;padding:30px}
+  .price-table table{width:100%;border-collapse:collapse;font-size:16px}
+  .price-table td{padding:12px 4px;border-bottom:2px dotted #f0d9bd}
+  .price-table td:last-child{text-align:right;font-weight:700}
+  .price-table tr.total td{border:none;font-size:20px;color:var(--orange-d);font-weight:900;padding-top:18px}
+  .support{background:#fff7d6;border-radius:28px;padding:30px;position:relative}
+  .support h3{color:var(--brown);font-size:19px;margin-bottom:10px}
+  .support ul{list-style:none;font-size:15px}
+  .support li{padding-left:1.4em;position:relative;margin-bottom:6px}
+  .support li::before{content:"●";position:absolute;left:0;color:var(--orange);font-size:12px;top:4px}
+  .support .result{margin-top:18px;background:#fff;border-radius:20px;padding:18px;text-align:center}
+  .support .result b{display:block;font-size:34px;color:var(--orange-d);line-height:1.3}
+  .note{font-size:13px;margin-top:14px;opacity:.8}
+  @media(max-width:820px){.price-box{grid-template-columns:1fr}}
+
+  /* flow */
+  .flow{background:var(--cream)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+  .step{background:#fff;border-radius:24px;padding:30px 18px 24px;text-align:center;position:relative}
+  .step::before{counter-increment:s;content:"STEP " counter(s);position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font-size:12px;font-weight:900;padding:3px 14px;border-radius:999px;letter-spacing:.1em}
+  .step .em{font-size:38px}
+  .step h3{color:var(--brown);font-size:18px;margin:6px 0}
+  .step p{font-size:14px}
+  @media(max-width:820px){.steps{grid-template-columns:1fr 1fr;row-gap:34px}}
+
+  /* contact */
+  .contact{background:var(--orange);color:#fff;text-align:center;position:relative}
+  .contact h2{font-size:clamp(24px,3.4vw,36px);font-weight:900;line-height:1.6}
+  .contact p{margin:12px 0 30px}
+  .tel-cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+  .tel{background:#fff;color:var(--brown);border-radius:24px;padding:20px 34px;text-decoration:none;min-width:280px}
+  .tel small{display:block;font-weight:700;color:var(--orange-d)}
+  .tel b{font-size:28px;letter-spacing:.05em}
+  footer{background:var(--brown);color:#f5e6d3;padding:40px 0;font-size:14px;text-align:center}
+  footer b{font-size:18px;color:#fff}
+  .fixed-cta{position:fixed;right:18px;bottom:18px;z-index:60}
+  .todo{background:#ffe08a;color:#7a4a00;padding:0 6px;border-radius:4px;font-size:.85em}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <svg viewBox="0 0 40 40"><path d="M20 4 3 18h5v17h24V18h5z" fill="#e8833a"/><rect x="16" y="23" width="8" height="12" rx="2" fill="#fff"/><circle cx="20" cy="15" r="3" fill="#f7d65a"/></svg>
+      <span><small>障がい者グループホーム</small>アットホーム</span>
+    </a>
+    <ul>
+      <li><a href="#about">アットホームについて</a></li>
+      <li><a href="#day">1日の暮らし</a></li>
+      <li><a href="#homes">ホーム紹介</a></li>
+      <li><a href="#price">料金</a></li>
+      <li><a href="#flow">ご利用の流れ</a></li>
+    </ul>
+    <a href="#contact" class="btn">見学・体験の相談</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">稲美町・播磨町の障がい者グループホーム</span>
+      <h1>「ただいま」が<br><span>うれしくなる</span>家。</h1>
+      <p class="lead">ひとりの時間も、みんなとの時間も、どちらも大切に。<br>アットホームは、あなたの「自分らしい毎日」を<br>そばでそっと支える、あたたかい住まいです。</p>
+      <a href="#contact" class="btn">まずは見学してみる</a>&nbsp;
+      <a href="#homes" class="btn line">ホームを見る</a>
+    </div>
+    <div class="hero-photo">
+      <img src="images/inami-gaikan.jpg" alt="稲美ホームの外観">
+      <img class="sub" src="images/inami-room.jpg" alt="明るい個室">
+      <div class="bubble">体験利用<br>できます</div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30 Q180 0 360 30 T720 30 T1080 30 T1440 30 V60 H0Z" fill="#fff"/></svg>
+<section class="message" id="about" style="padding-top:40px">
+  <div class="wrap">
+    <div class="ttl"><div class="en">MESSAGE</div><h2>ONE HOME for ONE LIFE</h2></div>
+    <div class="msg-box">
+      <p class="big">ひとりひとりの人生に、<br>ひとつの「わが家」を。</p>
+      <p>仕事から帰ってきて、あたたかいごはんを食べて、<br>ゆっくりお風呂に入って、自分の部屋でほっとひと息。</p>
+      <p>そんな“あたりまえ”の毎日が、<br>明日もがんばる力になると、わたしたちは信じています。</p>
+      <p>メリハリのある暮らしの中で、仕事や毎日の生活に<br>いきいきと取り組んでいけるように。<br>アットホームは、家族のような距離感で見守ります。</p>
+    </div>
+  </div>
+</section>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" style="background:#fff"><path d="M0 30 Q180 0 360 30 T720 30 T1080 30 T1440 30 V60 H0Z" fill="#fff8ee"/></svg>
+
+<section class="features" style="padding-top:40px">
+  <div class="wrap">
+    <div class="ttl"><div class="en">POINT</div><h2>アットホームの4つの安心</h2></div>
+    <div class="feat-grid">
+      <div class="feat"><div class="ico">🛏️</div><h3>プライベート<br>個室</h3><p>全室個室。自分だけの空間で、好きなことをしてゆっくり過ごせます。</p></div>
+      <div class="feat"><div class="ico">📶</div><h3>Wi-Fi・冷暖房<br>部屋鍵を完備</h3><p>快適さもプライバシーも大切に。一年中すごしやすいお部屋です。</p></div>
+      <div class="feat"><div class="ico">🤝</div><h3>世話人常駐で<br>安心</h3><p>困ったときはすぐ相談。食事や生活のことも、スタッフがサポートします。</p></div>
+      <div class="feat"><div class="ico">🏠</div><h3>体験利用<br>できます</h3><p>いきなり入居は不安…という方も大丈夫。まずはお試しで暮らしてみませんか。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="day" id="day">
+  <div class="wrap">
+    <div class="ttl"><div class="en">DAILY LIFE</div><h2>アットホームでの1日</h2></div>
+    <div class="timeline">
+      <div class="tl"><div class="time">6:30</div><div class="dot"></div><div class="em">⏰</div><div class="what">起床</div></div>
+      <div class="tl"><div class="time">7:30</div><div class="dot"></div><div class="em">🍙</div><div class="what">朝食</div></div>
+      <div class="tl"><div class="time">8:30</div><div class="dot"></div><div class="em">🚲</div><div class="what">出勤</div></div>
+      <div class="tl"><div class="time">17:00</div><div class="dot"></div><div class="em">🏡</div><div class="what">帰宅</div></div>
+      <div class="tl"><div class="time">19:00</div><div class="dot"></div><div class="em">🍲</div><div class="what">夕食</div></div>
+      <div class="tl"><div class="time">20:00</div><div class="dot"></div><div class="em">🛁</div><div class="what">入浴</div></div>
+      <div class="tl"><div class="time">22:00</div><div class="dot"></div><div class="em">🌙</div><div class="what">消灯</div></div>
+    </div>
+    <p class="day-note">帰宅後から夕食までは、お部屋でのんびりしたり、リビングでおしゃべりしたり。<br>過ごし方は自由です。生活リズムが整うことで、お仕事にも前向きに取り組めます。</p>
+  </div>
+</section>
+
+<section class="homes" id="homes">
+  <div class="wrap">
+    <div class="ttl"><div class="en">OUR HOMES</div><h2>2つのホームのご紹介</h2></div>
+
+    <div class="home">
+      <div class="pics">
+        <img src="images/inami-gaikan.jpg" alt="稲美ホーム外観">
+        <img src="images/inami-room.jpg" alt="稲美ホーム個室">
+      </div>
+      <div>
+        <span class="label">稲美ホーム</span>
+        <h3>やわらかな水色のおうち</h3>
+        <p>静かな住宅街にたたずむ、出窓がかわいい2階建て。お部屋はフローリングで日当たりがよく、大きな窓からやさしい光が入ります。</p>
+        <dl>
+          <dt>所在地</dt><dd>〒675-1123<br>兵庫県加古郡稲美町国北2-6</dd>
+          <dt>お部屋</dt><dd>個室（エアコン・カーテン付き）</dd>
+          <dt>定員</dt><dd><span class="todo">○名（要確認）</span></dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="home rev">
+      <div class="pics">
+        <img src="images/harima-gaikan.jpg" alt="播磨ホーム外観">
+        <img src="images/harima-bath.jpg" alt="播磨ホーム浴室">
+      </div>
+      <div>
+        <span class="label">播磨ホーム</span>
+        <h3>落ち着いたベージュのおうち</h3>
+        <p>ゆとりのある2階建ての一軒家。手すり付きの清潔な浴室で、一日の疲れをゆっくり癒やせます。</p>
+        <dl>
+          <dt>所在地</dt><dd><span class="todo">〒・住所（要確認）</span><br>兵庫県加古郡播磨町</dd>
+          <dt>お部屋</dt><dd>個室（エアコン付き）</dd>
+          <dt>定員</dt><dd><span class="todo">○名（要確認）</span></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <div class="ttl"><div class="en">PRICE</div><h2>ご利用料金（月額）</h2></div>
+    <div class="price-box">
+      <div class="price-table">
+        <table>
+          <tr><td>家賃</td><td>13,333円〜</td></tr>
+          <tr><td>食費</td><td>24,000円</td></tr>
+          <tr><td>水道光熱費</td><td>15,000円</td></tr>
+          <tr><td>日用品費</td><td>3,000円</td></tr>
+          <tr class="total"><td>合計</td><td>月額 55,333円</td></tr>
+        </table>
+      </div>
+      <div class="support">
+        <h3>💡 家賃補助が使えます</h3>
+        <ul>
+          <li>特定障がい者特別給付費 支給対象者：<b>−10,000円</b></li>
+          <li>市からの補助：<b>700円〜</b>（対象者によって変動あり）</li>
+        </ul>
+        <div class="result">支給・補助を受けた場合の負担額（例）<b>月額 45,333円</b></div>
+        <p class="note">※市からの補助金等によって変わります。金額についてはお気軽にご相談ください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <div class="ttl"><div class="en">FLOW</div><h2>ご利用までの流れ</h2></div>
+    <div class="steps">
+      <div class="step"><div class="em">📞</div><h3>お問い合わせ</h3><p>お電話でお気軽に。ご本人・ご家族・相談支援専門員さま、どなたからでも。</p></div>
+      <div class="step"><div class="em">👀</div><h3>見学</h3><p>実際のお部屋や雰囲気を見ていただけます。</p></div>
+      <div class="step"><div class="em">🧳</div><h3>体験利用</h3><p>数日間お試しで暮らして、合うかどうか確かめられます。</p></div>
+      <div class="step"><div class="em">🔑</div><h3>ご契約・入居</h3><p>ご納得いただけたら、新しい暮らしのスタートです。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>まずは、見学にいらっしゃいませんか？</h2>
+    <p>「ちょっと話を聞いてみたい」だけでも大歓迎です。</p>
+    <div class="tel-cards">
+      <a class="tel" href="tel:09069780055"><small>携帯（担当直通）</small><b>090-6978-0055</b></a>
+      <a class="tel" href="#"><small>TEL / FAX</small><b><span class="todo">079-458-240X</span></b></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <b>合同会社福祉アットホーム</b><br>
+  〒675-1115 兵庫県加古郡稲美町国岡4-61<br>
+  <small>© アットホーム All Rights Reserved.</small>
+</footer>
+
+<a href="#contact" class="btn fixed-cta">📞 見学予約</a>
+</body>
+</html>
